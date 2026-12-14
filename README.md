@@ -63,13 +63,13 @@ This account is for personal use. ATTENTION: Contents are highly AI-generated.
 </p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/apple/000000" height="48" alt="Apple" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/thinkpad/EE2624" height="48" alt="ThinkPad" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/archlinux/1793D1" height="48" alt="Arch Linux" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/kubuntu/0079C1" height="48" alt="Kubuntu" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nixos/3B5487" height="48" alt="NixOS" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/chinarailway/FF2600" height="48" alt="China Railway" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jrgroup/0A8C0D" height="48" alt="JR Group" />
+  <img src="https://cdn.simpleicons.org/apple/000000" height="50" alt="Apple" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/thinkpad/EE2624" height="50" alt="ThinkPad" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/archlinux/1793D1" height="50" alt="Arch Linux" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kubuntu/0079C1" height="50" alt="Kubuntu" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nixos/3B5487" height="50" alt="NixOS" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/chinarailway/FF2600" height="50" alt="China Railway" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jrgroup/0A8C0D" height="50" alt="JR Group" />
 </p>
 
 ---
