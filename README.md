@@ -65,11 +65,11 @@ This account is for personal use. ATTENTION: Contents are highly AI-generated.
 <p align="center">
   <img src="https://cdn.simpleicons.org/apple/000000" height="48" alt="Apple" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/thinkpad/EE2624" height="48" alt="ThinkPad" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/debian/A81D33" height="48" alt="Debian" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/archlinux/1793D1" height="48" alt="Arch Linux" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kubuntu/0079C1" height="48" alt="Kubuntu" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/nixos/3B5487" height="48" alt="NixOS" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/debian/A81D33" height="48" alt="Debian" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/fedora/51A2DA" height="48" alt="Fedora" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/deepin/007CFF" height="48" alt="deepin" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/latex/008080" height="48" alt="LaTeX" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/overleaf/35CE8C" height="48" alt="Overleaf" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/jupyter/F37626" height="48" alt="Jupyter" />&nbsp;&nbsp;
@@ -80,10 +80,6 @@ This account is for personal use. ATTENTION: Contents are highly AI-generated.
   <img src="https://cdn.simpleicons.org/pubmed/326599" height="48" alt="PubMed" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/elsevier/FF6C00" height="48" alt="Elsevier" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/arxiv/B31B1B" height="48" alt="arXiv" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/deepmind/4285F4" height="48" alt="DeepMind" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/claude/D97757" height="48" alt="Claude" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/deepseek/4D6BFE" height="48" alt="DeepSeek" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/qwen/635BFF" height="48" alt="Qwen" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/chinarailway/FF2600" height="48" alt="China Railway" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/jrgroup/0A8C0D" height="48" alt="JR Group" />
 </p>
