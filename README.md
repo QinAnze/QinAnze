@@ -5,7 +5,7 @@
 
 <!-- Typing SVG intro -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=34&duration=2500&pause=600&color=20B2AA&center=true&vCenter=true&width=430&height=52&lines=Welcome+to+%E9%AD%9A%E6%B2%A2;I+play+some+AI+here" alt="Typing SVG" />&nbsp;<picture><img src="https://raw.githubusercontent.com/QinAnze/QinAnze/refs/heads/output/dist/fortune.svg?v=4" alt="本周签运" /></picture>
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=34&duration=2640&pause=600&color=20B2AA&center=true&vCenter=true&width=430&height=52&lines=Welcome+to+%E9%AD%9A%E6%B2%A2;I+play+some+AI+here" alt="Typing SVG" />&nbsp;<picture><img src="https://raw.githubusercontent.com/QinAnze/QinAnze/refs/heads/output/dist/fortune.svg?v=4" alt="本周签运" /></picture>
 </p>
 
 ---
@@ -63,13 +63,13 @@ This account is for personal use. ATTENTION: Contents are highly AI-generated.
 </p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/apple/000000" height="50" alt="Apple" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/thinkpad/EE2624" height="50" alt="ThinkPad" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/archlinux/1793D1" height="50" alt="Arch Linux" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/kubuntu/0079C1" height="50" alt="Kubuntu" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nixos/3B5487" height="50" alt="NixOS" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/chinarailway/FF2600" height="50" alt="China Railway" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jrgroup/0A8C0D" height="50" alt="JR Group" />
+  <img src="https://cdn.simpleicons.org/apple/000000" height="64" alt="Apple" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/thinkpad/EE2624" height="64" alt="ThinkPad" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/archlinux/1793D1" height="64" alt="Arch Linux" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kubuntu/0079C1" height="64" alt="Kubuntu" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nixos/3B5487" height="64" alt="NixOS" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/chinarailway/FF2600" height="64" alt="China Railway" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jrgroup/0A8C0D" height="64" alt="JR Group" />
 </p>
 
 ---
