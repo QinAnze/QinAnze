@@ -70,6 +70,9 @@ ATTENTION: Contents are highly AI-generated.
   <img src="https://cdn.simpleicons.org/archlinux/1793D1" height="64" alt="Arch Linux" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/kubuntu/0079C1" height="64" alt="Kubuntu" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/nixos/3B5487" height="64" alt="NixOS" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/latex/008080" height="64" alt="LaTeX" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/overleaf/47A141" height="64" alt="Overleaf" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/elsevier/FF6C00" height="64" alt="Elsevier" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/chinarailway/FF2600" height="64" alt="China Railway" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/jrgroup/0A8C0D" height="64" alt="JR Group" />
 </p>
