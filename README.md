@@ -20,6 +20,10 @@ An undergraduate in China.
 
 Studying Bioengineering and SynBio.
 
+Learned some Python, C#, C++, and R before.
+
+Linux user. Windows enthusiast.
+
 Always happy to talk about interesting ideas, whatever the field — feel free to reach out and share yours.
 
 This account is for personal use.
